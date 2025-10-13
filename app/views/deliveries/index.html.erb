@@ -2,10 +2,13 @@
 
   <nav>
     <a href="/">Delivery Tracker</a>
+    
+    <% if user_signed_in? %>
     |
-    <a href="/users/edit">Edit profile</a>
-    |
-    <a href="/users/sign_out">Sign out</a>
+      <a href="/users/edit">Edit profile</a>
+      |
+      <a href="/users/sign_out">Sign out</a>
+    <% end %>
   </nav>
 
   <hr>
